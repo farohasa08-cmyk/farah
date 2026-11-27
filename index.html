@@ -1,0 +1,832 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(212%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(242%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EF%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#417b14">
+<meta name="description" content="جامعتك أقرب إليك | Farah | deployed with HTMLaunch">
+<link rel="canonical" href="https://farohasa08-cmyk.github.io/farah/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="جامعتك أقرب إليك | Farah">
+<meta property="og:title" content="جامعتك أقرب إليك | Farah">
+<meta property="og:description" content="جامعتك أقرب إليك | Farah | deployed with HTMLaunch">
+<meta property="og:url" content="https://farohasa08-cmyk.github.io/farah/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffarohasa08-cmyk.github.io%2Ffarah%2F?w=1200&h=630">
+<meta property="og:image:alt" content="جامعتك أقرب إليك | Farah">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="جامعتك أقرب إليك | Farah">
+<meta name="twitter:description" content="جامعتك أقرب إليك | Farah | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffarohasa08-cmyk.github.io%2Ffarah%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="جامعتك أقرب إليك | Farah">
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>جامعتك أقرب إليك | Farah</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;
+
+ background:#111;
+
+ color:white;
+
+ font-family:Arial,sans-serif;
+
+}
+
+:root{--gold:#c9a052;--panel:#202020}
+
+button,input{font-family:inherit}
+
+/* LOGIN */
+
+#login{
+
+ min-height:100vh;
+
+ display:flex;
+
+ align-items:center;
+
+ justify-content:center;
+
+ padding:20px;
+
+ background:linear-gradient(135deg,#111,#352817);
+
+}
+
+.login-box{
+
+ width:100%;
+
+ max-width:370px;
+
+ padding:30px;
+
+ background:#202020;
+
+ border:1px solid var(--gold);
+
+ border-radius:18px;
+
+ text-align:center;
+
+}
+
+.login-box svg{
+
+ width:65px;
+
+ height:65px;
+
+ stroke:var(--gold);
+
+ fill:none;
+
+ stroke-width:1.5;
+
+}
+
+input{
+
+ width:100%;
+
+ padding:14px;
+
+ margin:9px 0;
+
+ background:#303030;
+
+ border:1px solid #555;
+
+ border-radius:8px;
+
+ color:white;
+
+ font-size:16px;
+
+}
+
+button{
+
+ background:var(--gold);
+
+ color:#111;
+
+ border:0;
+
+ border-radius:8px;
+
+ padding:12px;
+
+ cursor:pointer;
+
+ font-weight:bold;
+
+}
+
+.login-box button{width:100%;margin-top:12px}
+
+/* APP */
+
+#app{display:none}
+
+header{
+
+ background:#1c1c1c;
+
+ padding:20px;
+
+ text-align:center;
+
+ border-bottom:2px solid var(--gold);
+
+}
+
+header h2{color:var(--gold)}
+
+header svg{
+
+ width:43px;
+
+ height:43px;
+
+ stroke:var(--gold);
+
+ fill:none;
+
+ stroke-width:1.5;
+
+}
+
+nav{
+
+ display:flex;
+
+ justify-content:center;
+
+ flex-wrap:wrap;
+
+ gap:9px;
+
+ background:#252525;
+
+ padding:13px;
+
+}
+
+nav button{padding:10px 15px}
+
+.container{
+
+ max-width:1150px;
+
+ margin:auto;
+
+ padding:20px;
+
+}
+
+.heading{
+
+ color:var(--gold);
+
+ border-right:3px solid var(--gold);
+
+ padding-right:10px;
+
+ margin-top:30px;
+
+}
+
+.welcome{
+
+ background:#252525;
+
+ border-radius:12px;
+
+ padding:18px;
+
+ margin-bottom:20px;
+
+}
+
+.welcome h3{color:var(--gold)}
+
+#map{
+
+ width:100%;
+
+ height:380px;
+
+ border:2px solid var(--gold);
+
+ border-radius:12px;
+
+ background:#292929;
+
+}
+
+#map iframe{
+
+ width:100%;
+
+ height:100%;
+
+ border:0;
+
+ border-radius:10px;
+
+}
+
+.search{
+
+ margin:20px 0;
+
+}
+
+.cards{
+
+ display:grid;
+
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+
+ gap:14px;
+
+}
+
+.card{
+
+ background:#222;
+
+ border:1px solid #70572d;
+
+ border-radius:12px;
+
+ padding:17px;
+
+ text-align:center;
+
+ transition:.2s;
+
+}
+
+.card:hover{
+
+ border-color:var(--gold);
+
+ transform:translateY(-3px);
+
+}
+
+.card svg{
+
+ width:39px;
+
+ height:39px;
+
+ stroke:var(--gold);
+
+ fill:none;
+
+ stroke-width:1.7;
+
+ stroke-linecap:round;
+
+ stroke-linejoin:round;
+
+}
+
+.card h3{
+
+ font-size:15px;
+
+ min-height:35px;
+
+}
+
+.card p{
+
+ color:#aaa;
+
+ font-size:12px;
+
+}
+
+.card button{
+
+ width:100%;
+
+ margin-top:8px;
+
+}
+
+.secondary{
+
+ background:#333;
+
+ color:white;
+
+ border:1px solid var(--gold);
+
+}
+
+.small{
+
+ color:#aaa;
+
+ font-size:12px;
+
+}
+
+footer{
+
+ text-align:center;
+
+ background:#1d1d1d;
+
+ border-top:1px solid var(--gold);
+
+ padding:25px 12px;
+
+ margin-top:35px;
+
+}
+
+footer .author{
+
+ color:var(--gold);
+
+ font-size:15px;
+
+ font-weight:bold;
+
+ letter-spacing:1px;
+
+}
+
+footer p{color:#aaa;font-size:12px}
+
+@media(max-width:500px){
+
+ #map{height:330px}
+
+ .container{padding:13px}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div id="login">
+
+ <div class="login-box">
+
+  <svg viewBox="0 0 24 24">
+
+   <path d="M2 10L12 3L22 10L12 17Z"/>
+
+   <path d="M6 12v5c4 3 8 3 12 0v-5"/>
+
+   <path d="M22 10v6"/>
+
+  </svg>
+
+  <h2 style="color:var(--gold)">جامعتك أقرب إليك</h2>
+
+  <p>الدليل الجامعي الذكي</p>
+
+  <input id="username" placeholder="اسم المستخدم">
+
+  <input id="password" type="password" placeholder="كلمة المرور">
+
+  <button onclick="login()">تسجيل الدخول</button>
+
+  <p id="error" style="color:#ff7777"></p>
+
+ </div>
+
+</div>
+
+<!-- MAIN APP -->
+
+<div id="app">
+
+<header>
+
+ <svg viewBox="0 0 24 24">
+
+  <path d="M2 10L12 3L22 10L12 17Z"/>
+
+  <path d="M6 12v5c4 3 8 3 12 0v-5"/>
+
+ </svg>
+
+ <h2>جامعتك أقرب إليك</h2>
+
+ <p>دليلك للوصول إلى جميع مرافق جامعة سرت</p>
+
+</header>
+
+<nav>
+
+ <button onclick="go('home')">الرئيسية</button>
+
+ <button onclick="go('mapSection')">الخريطة</button>
+
+ <button onclick="go('colleges')">الكليات</button>
+
+ <button onclick="go('services')">الخدمات</button>
+
+ <button onclick="logout()">خروج</button>
+
+</nav>
+
+<div class="container" id="home">
+
+ <div class="welcome">
+
+  <h3>مرحباً بك في جامعتك</h3>
+
+  <p>ابحث عن الكلية أو المرفق الذي تريد الوصول إليه.</p>
+
+ </div>
+
+ <h3 class="heading" id="mapSection">الخريطة التفاعلية</h3>
+
+ <p class="small">
+
+  اضغط على أي موقع من القائمة لتظهر وجهته على الخريطة.
+
+ </p>
+
+ <div id="map">
+
+  <iframe id="mapFrame"
+
+  src="https://maps.google.com/maps?q=Sirte%20University%2C%20Libya&output=embed"
+
+  loading="lazy">
+
+  </iframe>
+
+ </div>
+
+ <h3 class="heading" id="colleges">كليات جامعة سرت</h3>
+
+ <input class="search"
+
+ id="search"
+
+ placeholder="ابحث عن كلية..."
+
+ oninput="renderColleges()">
+
+ <div class="cards" id="collegeList"></div>
+
+ <h3 class="heading" id="services">الإدارات والمراكز والخدمات</h3>
+
+ <div class="cards" id="serviceList"></div>
+
+</div>
+
+<footer>
+
+ <p>مشروع جامعتك أقرب إليك</p>
+
+ <div class="author">
+
+  Designed & Developed by
+
+  <br>
+
+  Farah Salem Alhussain
+
+ </div>
+
+ <p>All Rights Reserved © 2026</p>
+
+</footer>
+
+</div>
+
+<script>
+
+// LOGIN
+
+function login(){
+
+ let u=document.getElementById("username").value;
+
+ let p=document.getElementById("password").value;
+
+ if(u==="student" && p==="1234"){
+
+  document.getElementById("login").style.display="none";
+
+  document.getElementById("app").style.display="block";
+
+ }else{
+
+  document.getElementById("error").innerText=
+
+  "اسم المستخدم أو كلمة المرور غير صحيحة";
+
+ }
+
+}
+
+function logout(){
+
+ document.getElementById("app").style.display="none";
+
+ document.getElementById("login").style.display="flex";
+
+}
+
+// SVG ICONS
+
+const icons={
+
+ college:`<svg viewBox="0 0 24 24">
+
+ <path d="M2 10L12 3L22 10L12 17Z"/>
+
+ <path d="M6 12v6m12-6v6M3 21h18"/>
+
+ </svg>`,
+
+ computer:`<svg viewBox="0 0 24 24">
+
+ <rect x="3" y="4" width="18" height="14" rx="2"/>
+
+ <path d="M8 22h8m-4-4v4"/>
+
+ </svg>`,
+
+ book:`<svg viewBox="0 0 24 24">
+
+ <path d="M4 4h7a3 3 0 013 3v14a3 3 0 00-3-3H4z"/>
+
+ <path d="M20 4h-6v17a3 3 0 013-3h3z"/>
+
+ </svg>`,
+
+ medical:`<svg viewBox="0 0 24 24">
+
+ <rect x="3" y="3" width="18" height="18" rx="3"/>
+
+ <path d="M12 7v10m-5-5h10"/>
+
+ </svg>`,
+
+ building:`<svg viewBox="0 0 24 24">
+
+ <rect x="3" y="3" width="18" height="18"/>
+
+ <path d="M8 7h2m4 0h2M8 12h2m4 0h2M10 21v-5h4v5"/>
+
+ </svg>`,
+
+ location:`<svg viewBox="0 0 24 24">
+
+ <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0z"/>
+
+ <circle cx="12" cy="10" r="2.5"/>
+
+ </svg>`,
+
+ library:`<svg viewBox="0 0 24 24">
+
+ <path d="M4 4v16m5-16v16m5-16v16m5-16v16M2 21h20"/>
+
+ </svg>`,
+
+ service:`<svg viewBox="0 0 24 24">
+
+ <circle cx="12" cy="12" r="9"/>
+
+ <path d="M12 8v4l3 2"/>
+
+ </svg>`
+
+};
+
+// OFFICIAL COLLEGE LIST
+
+const colleges=[
+
+ ["كلية تقنية المعلومات","سرت","computer"],
+
+ ["كلية الهندسة","سرت","college"],
+
+ ["كلية العلوم","سرت","book"],
+
+ ["كلية الاقتصاد","سرت","building"],
+
+ ["كلية الزراعة","سرت","college"],
+
+ ["كلية التربية","سرت","book"],
+
+ ["كلية القانون","سرت","book"],
+
+ ["كلية الآداب","سرت","book"],
+
+ ["كلية العلوم الصحية","سرت","medical"],
+
+ ["كلية الطب البشري","سرت","medical"],
+
+ ["كلية طب وجراحة الفم والأسنان","سرت","medical"],
+
+ ["كلية الآداب والعلوم","زمزم","book"],
+
+ ["كلية العلوم التطبيقية والإنسانية","هراوة","college"],
+
+ ["كلية هندسة الطاقة والتعدين","مرادة","college"]
+
+];
+
+// SERVICES AND UNIVERSITY FACILITIES
+
+const services=[
+
+ ["الإدارة العامة للجامعة","المقر الرئيسي","building"],
+
+ ["مكتب المسجل العام","سرت","service"],
+
+ ["إدارة الدراسات العليا والتدريب","سرت","book"],
+
+ ["مركز التعليم الإلكتروني","المقر الرئيسي","computer"],
+
+ ["البوابة الإلكترونية للطلاب","خدمة إلكترونية","computer"],
+
+ ["البريد الأكاديمي","خدمة إلكترونية","service"],
+
+ ["المكتبة الجامعية","الجامعة","library"],
+
+ ["المعامل والمختبرات","حسب الكلية","college"],
+
+ ["الإدارات الجامعية","المقر الرئيسي","building"],
+
+ ["المكاتب الجامعية","المقر الرئيسي","service"],
+
+ ["اللجان الدائمة","الجامعة","book"],
+
+ ["البحث العلمي","الجامعة","book"],
+
+ ["التعاون الدولي","الجامعة","location"],
+
+ ["شؤون الطلاب","الجامعة","service"]
+
+];
+
+// MAP SEARCH
+
+function openMap(name,location){
+
+ let query=name+" جامعة سرت "+location+" ليبيا";
+
+ document.getElementById("mapFrame").src=
+
+ "https://maps.google.com/maps?q="+
+
+ encodeURIComponent(query)+"&output=embed";
+
+ document.getElementById("mapSection").scrollIntoView({
+
+  behavior:"smooth"
+
+ });
+
+}
+
+function directions(name,location){
+
+ let query=name+" جامعة سرت "+location+" ليبيا";
+
+ window.open(
+
+ "https://www.google.com/maps/dir/?api=1&destination="+
+
+ encodeURIComponent(query),
+
+ "_blank"
+
+ );
+
+}
+
+// CREATE COLLEGE CARDS
+
+function renderColleges(){
+
+ let q=document.getElementById("search").value.trim();
+
+ let list=document.getElementById("collegeList");
+
+ list.innerHTML="";
+
+ colleges.filter(c=>c[0].includes(q)||c[1].includes(q))
+
+ .forEach(c=>{
+
+  list.innerHTML+=`
+
+  <div class="card">
+
+   ${icons[c[2]]}
+
+   <h3>${c[0]}</h3>
+
+   <p>الموقع: ${c[1]}</p>
+
+   <button onclick="openMap('${c[0]}','${c[1]}')">
+
+    عرض على الخريطة
+
+   </button>
+
+   <button class="secondary"
+
+   onclick="directions('${c[0]}','${c[1]}')">
+
+    الاتجاهات
+
+   </button>
+
+  </div>`;
+
+ });
+
+}
+
+// CREATE SERVICE CARDS
+
+function renderServices(){
+
+ let list=document.getElementById("serviceList");
+
+ services.forEach(s=>{
+
+  list.innerHTML+=`
+
+  <div class="card">
+
+   ${icons[s[2]]}
+
+   <h3>${s[0]}</h3>
+
+   <p>${s[1]}</p>
+
+   <button onclick="openMap('${s[0]}','${s[1]}')">
+
+    البحث عن الموقع
+
+   </button>
+
+  </div>`;
+
+ });
+
+}
+
+function go(id){
+
+ document.getElementById(id).scrollIntoView({
+
+  behavior:"smooth"
+
+ });
+
+}
+
+renderColleges();
+
+renderServices();
+
+</script>
+
+</body>
+
+</html>
